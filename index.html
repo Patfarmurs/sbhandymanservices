@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SB Handyman Services</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white text-slate-900">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 w-full z-50 glass-header border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+
+      <a href="index.html" class="flex items-center gap-2 text-2xl font-black text-blue-600 tracking-tight">
+        <i data-lucide="wrench"></i>
+        SBHS
+      </a>
+
+      <div class="hidden md:flex items-center gap-10 font-bold text-sm uppercase tracking-widest">
+        <a href="index.html" class="nav-link active-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="contact.html" class="nav-link text-orange-500">Contact</a>
+      </div>
+
+      <button id="menu-btn" class="md:hidden">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="mobile-menu md:hidden">
+    <div class="flex justify-end mb-16">
+      <button id="close-btn">
+        <i data-lucide="x" class="w-10 h-10"></i>
+      </button>
+    </div>
+
+    <div class="flex flex-col gap-8 text-3xl font-black">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="pt-36 pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <div>
+          <p class="uppercase tracking-[0.3em] text-sm font-bold text-blue-600 mb-6">
+            Trusted Handyman Experts
+          </p>
+
+          <h1 class="text-6xl md:text-8xl font-black leading-none mb-8">
+            Home Repairs
+            <span class="text-blue-600">Perfected.</span>
+          </h1>
+
+          <p class="text-xl text-slate-500 leading-relaxed mb-10 max-w-xl">
+            Professional handyman solutions for plumbing, electrical work,
+            renovations, painting, tiling, and residential maintenance.
+          </p>
+
+          <div class="flex flex-wrap gap-4 mb-10">
+
+            <div class="trust-badge">
+              ✔ 15+ Years Experience
+            </div>
+
+            <div class="trust-badge">
+              ✔ Licensed Professionals
+            </div>
+
+            <div class="trust-badge">
+              ✔ Fast Response
+            </div>
+
+          </div>
+
+          <div class="flex gap-4 flex-wrap">
+            <a href="services.html" class="primary-btn">
+              Explore Services
+            </a>
+
+            <a href="contact.html" class="secondary-btn">
+              Book Service
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="rounded-[40px] overflow-hidden shadow-2xl h-[450px] md:h-[700px]">
+
+  <img
+    src="images/Home-hero.jpg"
+    alt="SB Handyman Services"
+    class="w-full h-full object-cover"
+  >
+
+</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED SERVICES -->
+  <section class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="section-heading">
+        <p>OUR SERVICES</p>
+        <h2>Professional Solutions For Every Home</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="service-card">
+          <i data-lucide="droplet"></i>
+          <h3>Plumbing Repairs</h3>
+          <p>
+            Leak detection, pipe replacement,
+            bathroom installations and emergency plumbing solutions.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i data-lucide="zap"></i>
+          <h3>Electrical Work</h3>
+          <p>
+            Safe electrical installations, rewiring,
+            lighting upgrades and maintenance services.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i data-lucide="brush"></i>
+          <h3>Interior Painting</h3>
+          <p>
+            Premium painting services with modern finishes
+            for residential and commercial properties.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="services.html" class="primary-btn">
+          View All Services
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+        <div class="rounded-[40px] overflow-hidden shadow-2xl h-[450px] md:h-[700px]">
+
+  <img
+    src="images/Componay-hero.jpg"
+    alt="SB Handyman Services"
+    class="w-full h-full object-cover"
+  >
+
+</div>
+
+        <div>
+
+          <p class="section-label">
+            WHY CHOOSE US?
+          </p>
+
+          <h2 class="section-title">
+            Built On Trust,
+            Quality & Reliability
+          </h2>
+
+          <div class="space-y-8 mt-10">
+
+            <div class="feature-box">
+              <h3>Professional Team</h3>
+              <p>
+                Skilled experts trained to deliver high-quality workmanship.
+              </p>
+            </div>
+
+            <div class="feature-box">
+              <h3>Affordable Pricing</h3>
+              <p>
+                Transparent pricing with no hidden costs or surprise charges.
+              </p>
+            </div>
+
+            <div class="feature-box">
+              <h3>Fast Service</h3>
+              <p>
+                Quick response times for urgent repairs and projects.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 bg-slate-900 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+
+      <p class="uppercase tracking-[0.3em] text-sm font-bold text-blue-400 mb-6">
+        READY TO START?
+      </p>
+
+      <h2 class="text-5xl font-black mb-8 leading-tight">
+        Need Reliable Handyman Services?
+      </h2>
+
+      <p class="text-slate-400 text-lg mb-10">
+        Contact SB Handyman Services today and request a free quotation.
+      </p>
+
+      <a href="contact.html" class="cta-btn">
+        Request A Quote
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 text-center text-sm text-slate-400 border-t border-slate-100">
+    © 2026 SB Handyman Services. All Rights Reserved.
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

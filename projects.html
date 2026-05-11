@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projects | SB Handyman Services</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white text-slate-900 overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 w-full z-50 glass-header border-b border-slate-200">
+
+    <div class="max-w-7xl mx-auto px-5 md:px-6 h-20 flex items-center justify-between">
+
+      <!-- LOGO -->
+      <a href="index.html" class="flex items-center gap-2 text-2xl font-black text-blue-600 tracking-tight">
+
+        <i data-lucide="wrench" class="w-7 h-7"></i>
+
+        SBHS
+
+      </a>
+
+      <!-- DESKTOP NAV -->
+      <div class="hidden md:flex items-center gap-10 font-bold text-sm uppercase tracking-widest">
+
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="projects.html" class="nav-link active-link">Projects</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+        <a href="contact.html" class="nav-link text-orange-500">Contact</a>
+
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button id="menu-btn" class="md:hidden text-slate-900">
+
+        <i data-lucide="menu" class="w-8 h-8"></i>
+
+      </button>
+
+    </div>
+
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="mobile-menu md:hidden">
+    
+    <!-- CLOSE BUTTON -->
+    <div class="flex justify-end mb-12">
+
+      <button id="close-btn">
+
+        <i data-lucide="x" class="w-10 h-10"></i>
+
+      </button>
+
+    </div>
+
+    <!-- MOBILE LINKS -->
+    <div class="flex flex-col gap-8 text-3xl font-black">
+
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="services.html" class="mobile-link">Services</a>
+      <a href="projects.html" class="mobile-link">Projects</a>
+      <a href="testimonials.html" class="mobile-link">Testimonials</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+
+    </div>
+
+  </div>
+
+  <!-- HERO -->
+  <section class="pt-32 md:pt-36 pb-20 md:pb-24 bg-slate-50 overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-5 md:px-6 text-center">
+
+      <p class="section-label reveal">
+        OUR PROJECTS
+      </p>
+
+      <h1 class="text-4xl sm:text-5xl md:text-7xl font-black leading-tight mb-6 md:mb-8 reveal">
+
+        Craftsmanship That
+        <span class="text-blue-600 block md:inline">
+          Speaks For Itself.
+        </span>
+
+      </h1>
+
+      <p class="max-w-3xl mx-auto text-lg md:text-xl text-slate-500 leading-relaxed reveal">
+
+        Explore some of our completed renovation, repair,
+        painting, tiling, plumbing, and maintenance projects.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS GRID -->
+  <section class="py-20 md:py-24 overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-5 md:px-6">
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+
+        <!-- PROJECT CARD -->
+        <div
+          class="bg-white rounded-[30px] overflow-hidden shadow-sm hover:-translate-y-2 transition duration-300 reveal">
+
+          <div class="h-[240px] md:h-[260px] overflow-hidden">
+
+            <img src="images/Kitchen.jpg" alt="Kitchen Renovation"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700">
+
+          </div>
+
+          <div class="p-6 md:p-8">
+
+            <p class="uppercase tracking-[0.25em] text-xs font-bold text-blue-600 mb-4">
+              Renovation
+            </p>
+
+            <h3 class="text-2xl font-black mb-4 break-words">
+              Modern Kitchen Upgrade
+            </h3>
+
+            <p class="text-slate-500 leading-relaxed">
+              Complete kitchen renovation including tiling,
+              cabinetry, plumbing, and lighting upgrades.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div
+          class="bg-white rounded-[30px] overflow-hidden shadow-sm hover:-translate-y-2 transition duration-300 reveal delay-75">
+
+          <div class="h-[240px] md:h-[260px] overflow-hidden">
+
+            <img src="images/Plumbing.jpg" alt="Bathroom Remodel"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700">
+
+          </div>
+
+          <div class="p-6 md:p-8">
+
+            <p class="uppercase tracking-[0.25em] text-xs font-bold text-blue-600 mb-4">
+              Plumbing
+            </p>
+
+            <h3 class="text-2xl font-black mb-4 break-words">
+              Luxury Bathroom Remodel
+            </h3>
+
+            <p class="text-slate-500 leading-relaxed">
+              Full bathroom transformation with modern finishes,
+              shower installation, and premium fittings.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div
+          class="bg-white rounded-[30px] overflow-hidden shadow-sm hover:-translate-y-2 transition duration-300 reveal delay-150">
+
+          <div class="h-[240px] md:h-[260px] overflow-hidden">
+
+            <img src="images/painting.jpg" alt="Painting Project"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700">
+
+          </div>
+
+          <div class="p-6 md:p-8">
+
+            <p class="uppercase tracking-[0.25em] text-xs font-bold text-blue-600 mb-4">
+              Painting
+            </p>
+
+            <h3 class="text-2xl font-black mb-4 break-words">
+              Interior Painting Project
+            </h3>
+
+            <p class="text-slate-500 leading-relaxed">
+              Premium interior painting with modern color palettes
+              and high-quality finishes.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div
+          class="bg-white rounded-[30px] overflow-hidden shadow-sm hover:-translate-y-2 transition duration-300 reveal">
+
+          <div class="h-[240px] md:h-[260px] overflow-hidden">
+
+            <img src="images/Paving.jpg" alt="Paving Installation"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700">
+
+          </div>
+
+          <div class="p-6 md:p-8">
+
+            <p class="uppercase tracking-[0.25em] text-xs font-bold text-blue-600 mb-4">
+              Paving
+            </p>
+
+            <h3 class="text-2xl font-black mb-4 break-words">
+              Outdoor Paving Installation
+            </h3>
+
+            <p class="text-slate-500 leading-relaxed">
+              Durable outdoor paving project designed
+              for modern residential properties.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- PROJECT 5 -->
+        <div
+          class="bg-white rounded-[30px] overflow-hidden shadow-sm hover:-translate-y-2 transition duration-300 reveal delay-75">
+
+          <div class="h-[240px] md:h-[260px] overflow-hidden">
+
+            <img src="images/installing-light.jpg" alt="Smart Lighting"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700">
+
+          </div>
+
+          <div class="p-6 md:p-8">
+
+            <p class="uppercase tracking-[0.25em] text-xs font-bold text-blue-600 mb-4">
+              Electrical
+            </p>
+
+            <h3 class="text-2xl font-black mb-4 break-words">
+              Smart Lighting Installation
+            </h3>
+
+            <p class="text-slate-500 leading-relaxed">
+              Electrical upgrades including smart lighting
+              systems and modern wiring solutions.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- PROJECT 6 -->
+        <div
+          class="bg-white rounded-[30px] overflow-hidden shadow-sm hover:-translate-y-2 transition duration-300 reveal delay-150">
+
+          <div class="h-[240px] md:h-[260px] overflow-hidden">
+
+            <img src="images/spencer-tilling.jpeg" alt="Floor Tiling"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700">
+
+          </div>
+
+          <div class="p-6 md:p-8">
+
+            <p class="uppercase tracking-[0.25em] text-xs font-bold text-blue-600 mb-4">
+              Tiling
+            </p>
+
+            <h3 class="text-2xl font-black mb-4 break-words">
+              Premium Floor Tiling
+            </h3>
+
+            <p class="text-slate-500 leading-relaxed">
+              Precision floor tiling installation with clean,
+              durable, and modern finishes.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BEFORE & AFTER -->
+  <section class="py-20 md:py-24 bg-slate-50 overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-5 md:px-6">
+
+      <div class="section-heading reveal">
+
+        <p>BEFORE & AFTER</p>
+
+        <h2>
+          Transforming Spaces Professionally
+        </h2>
+
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10">
+
+        <!-- BEFORE -->
+        <div class="reveal">
+
+          <div class="rounded-[30px] overflow-hidden shadow-xl mb-6 h-[300px] md:h-[450px]">
+
+            <img src="images/Before.jpeg" alt="Before Renovation" class="w-full h-full object-cover">
+
+          </div>
+
+          <h3 class="text-2xl md:text-3xl font-black mb-4">
+            Before Renovation
+          </h3>
+
+          <p class="text-slate-500 leading-relaxed">
+            Outdated and damaged space before the renovation process.
+          </p>
+
+        </div>
+
+        <!-- AFTER -->
+        <div class="reveal delay-150">
+
+          <div class="rounded-[30px] overflow-hidden shadow-xl mb-6 h-[300px] md:h-[450px]">
+
+            <img src="images/After.jpeg" alt="After Renovation" class="w-full h-full object-cover">
+
+          </div>
+
+          <h3 class="text-2xl md:text-3xl font-black mb-4">
+            After Renovation
+          </h3>
+
+          <p class="text-slate-500 leading-relaxed">
+            Clean modern transformation completed by SB Handyman Services.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 md:py-24 bg-slate-900 text-white overflow-hidden">
+
+    <div class="max-w-4xl mx-auto px-5 md:px-6 text-center reveal">
+
+      <p class="uppercase tracking-[0.3em] text-sm font-bold text-blue-400 mb-6">
+        START YOUR PROJECT
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-black leading-tight mb-8">
+
+        Ready To Transform
+        Your Property?
+
+      </h2>
+
+      <p class="text-lg text-slate-400 mb-10">
+
+        Contact SB Handyman Services today
+        and let's bring your vision to life.
+
+      </p>
+
+      <a href="contact.html" class="cta-btn">
+        Request A Quote
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 text-center text-sm text-slate-400 border-t border-slate-100">
+
+    © 2026 SB Handyman Services. All Rights Reserved.
+
+  </footer>
+
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
